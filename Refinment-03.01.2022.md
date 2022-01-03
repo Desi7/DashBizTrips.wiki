@@ -1,0 +1,18 @@
+## 💭 Attendies
+- Nils Heydecker
+- Desirée Hilti
+- Kimberly Moorhouse
+
+## 💻 What has been refined?
+
+We added to storys and refined them today :)
+
+- Netflify Setup
+  - story points = 3
+
+- Pagination
+  - story points = 3 
+
+## ✏ Author
+
+Desirée Hilti
