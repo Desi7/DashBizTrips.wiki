@@ -15,5 +15,5 @@
 ## 🗨 Are there any Problems at the moment and how could they be solved?
 At the moment there are no Problems.
 
-### ✏ Author
+## ✏ Author
 Kimberly Moorhouse
