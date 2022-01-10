@@ -8,12 +8,12 @@
 
 * CLean-Up, Nils Heydecker
 * GH Actions Pipeline, Nils Heydecker
-* Write README, Desirée Hilti
 
 ## 🕒 What is still in Progress?
 
 * design edit and delete button, Kimberly Moorhouse
 * Delete BizTrips, Nils Heydecker
+* Write README, Desirée Hilti
 
 ## 🗨 Are there any Problems at the moment and how could they be solved?
 
