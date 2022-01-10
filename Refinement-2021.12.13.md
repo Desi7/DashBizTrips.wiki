@@ -23,5 +23,5 @@ The stories have been created in the last refinement. In this refinement we adde
 - Write readme
     - story points = 13
 
-### ✏ Author
+## ✏ Author
 Kimberly Moorhouse
