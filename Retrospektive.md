@@ -18,8 +18,10 @@
 
 ### Wie war die Kommunikation im Team? 🗨
 
+### Wo gibt es Verbesserungspotential? 📑
+
 ## Zusammenfassung
 
 
-### Wo gibt es Verbesserungspotential? 📑
+
 
