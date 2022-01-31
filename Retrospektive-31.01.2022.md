@@ -11,13 +11,13 @@
 
 ## Kimberly Moorhouse ✏
 ### Was wurde gut gemacht? ✔
-Wir konnten uns sehr gut organisieren und wir konnten gut miteinander arbeiten sowie haben wir Agile gearbeitet. Dabei hatten wir viele Refinements für die Stories, damit alles klar wird. Die Teamarbeit hat mich sehr erfreut.
+- Wir konnten uns sehr gut organisieren und wir konnten gut miteinander arbeiten sowie haben wir Agile gearbeitet. Dabei hatten wir viele Refinements für die Stories, damit alles klar wird. Die Teamarbeit hat mich sehr erfreut.
 
 ### Wie war die Kommunikation im Team? 🗨
-Die Kommunikation war an den einen Tagen besser und an den anderen Tagen schlechter, aber wir konnten immer gut arbeiten. Falls es Probleme gab, konnte ich jemanden fragen und sie konnten mir helfen.
+- Die Kommunikation war an den einen Tagen besser und an den anderen Tagen schlechter, aber wir konnten immer gut arbeiten. Falls es Probleme gab, konnte ich jemanden fragen und sie konnten mir helfen.
 
 ### Wo gibt es Verbesserungspotential? 📑
-Zwischendurch hatte es kleine Mangel an der Kommunikation, aber diese sind sehr klein. Meiner Meinung nach konnten wir mehr erreichen, aber ich bin immer noch zufrieden mit unserem Resultat diesen Sprints.
+- Zwischendurch hatte es kleine Mangel an der Kommunikation, aber diese sind sehr klein. Meiner Meinung nach konnten wir mehr erreichen, aber ich bin immer noch zufrieden mit unserem Resultat diesen Sprints.
 
 ## Nils Heydecker ✏
 ### Was wurde gut gemacht? ✔
@@ -30,7 +30,7 @@ Zwischendurch hatte es kleine Mangel an der Kommunikation, aber diese sind sehr 
 - Sich weniger überarbeiten.
 
 ## Zusammenfassung
-
+- 
 
 
 
