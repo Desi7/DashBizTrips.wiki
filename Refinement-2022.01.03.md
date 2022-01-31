@@ -11,7 +11,10 @@ We added to storys and refined them today :)
   - story points = 3
 
 - Pagination
-  - story points = 3 
+  - story points = 3
+
+- jest-tests
+  - story points = 3
 
 ## ✏ Author
 
