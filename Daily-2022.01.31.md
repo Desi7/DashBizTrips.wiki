@@ -14,4 +14,4 @@
 At the moment there are no Problems.
 
 ## ✏ Author
-Desirée HIlti
+Desirée Hilti
