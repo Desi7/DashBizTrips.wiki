@@ -1,10 +1,12 @@
 # Review
-## What has been finished?
+***
+## What has been finished? 
 
-## What can be shown?
+## What can be shown? 💻
 - 
 
-## Did we react our goal?
 
-## Author
+## Did we react our goal? 💭
+
+## Author ✏
  Kimberly Moorhouse
