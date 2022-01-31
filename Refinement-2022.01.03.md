@@ -5,7 +5,7 @@
 
 ## 💻 What has been refined?
 
-We added to storys and refined them today :)
+We added two storys and refined them today :)
 
 - Netflify Setup
   - story points = 3
