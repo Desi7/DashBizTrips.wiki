@@ -30,5 +30,5 @@
 - Sich weniger überarbeiten.
 
 ## Zusammenfassung
-- Als Team haben wir sehr gut gearbeitet, uns organisiert und das Projekt mit Agilität bearbeitet. Wie die einzelnen Team-Member hier in der Retrospektive geschrieben haben, sind wir ein gutes Team, das auch gut miteinander kommunizieren können.
+Als Team haben wir sehr gut gearbeitet, uns organisiert und das Projekt mit Agilität bearbeitet. Wie die einzelnen Team-Member hier in der Retrospektive geschrieben haben, sind wir ein gutes Team, das auch gut miteinander kommunizieren können.
 Zum Verbessern haben wir, dass wir uns nicht zu fest überarbeiten sollen und dass wir bei den Storypoints mehr kommunizieren, damit wir uns einig werden. Wenn jemand jedoch überhaupt nicht dem zugestimmt hat, konnte die Person sich melden und so das lösen.
